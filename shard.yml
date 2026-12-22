@@ -1,0 +1,10 @@
+name: ara3857
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Routine Rehearsal — hands-on visual routines trainer with progressive exercises and immediate feedback (ARA 3857, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3857:
+    main: src/main.cr

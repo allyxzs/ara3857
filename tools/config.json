@@ -1,0 +1,33 @@
+{
+ "n": 3857,
+ "name": "Routine Rehearsal",
+ "function": "hands-on visual routines trainer with progressive exercises and immediate feedback",
+ "palette": "#93c5fd",
+ "layout": "pilltop",
+ "port": 38570,
+ "defaults": [
+  5.0,
+  26.0,
+  8.0,
+  70.0
+ ],
+ "result": [
+  130.0,
+  40.0,
+  28.0,
+  20.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Exercises per session",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Practice minutes per week",
+  "Exercises per week",
+  "Successful exercises per week",
+  "Sessions in 4 weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"34\" width=\"26\" height=\"72\" fill=\"#93c5fd\"/><rect x=\"50\" y=\"18\" width=\"26\" height=\"88\" fill=\"#93c5fd\" opacity=\".7\"/><rect x=\"84\" y=\"46\" width=\"24\" height=\"60\" fill=\"#93c5fd\" opacity=\".5\"/></svg>"
+}
